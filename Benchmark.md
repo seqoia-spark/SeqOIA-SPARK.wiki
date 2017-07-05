@@ -33,7 +33,7 @@ Deux types de métriques devront être pris en compte pour vérifier la pertinen
 
 Figure 1. Schéma du pipeline à tester avec la technologie Spark. En ellipse, les fichiers, en rectangle les outils et en rouge les étapes non disponibles en Spark pour le moment.
 
-	## Métriques biologiques
+	Métriques biologiques
 
 Les résultats biologiques du pipeline doivent être identiques à celui issu du même processus sans utilisation de la technologie Spark. Pour cela, les variants récupérés dans les VCF par échantillons seront comparés entre les deux pipelines. 
 Dans le cas où les variants attendus sont connus, on peut alors proposer deux métriques supplémentaires : la spécificité et la sensibilité. La spécificité est la probabilité de bien détecter les faux positifs, donc ne pas les retrouver dans le VCF. La sensibilité correspond à la probabilité de rapporter les vrais positifs. A notre niveau, cela représente les variants connus et attendus dans le résultat final.
@@ -43,7 +43,7 @@ Sensibilité =  VP/(VP+FN)
 
 Spécificité=  VN/(VN+FP)
 
-	## Métriques techniques
+	Métriques techniques
 
 Au niveau des métriques techniques, les temps d’exécutions du pipeline (CPU et réel) doivent être pris en compte. L’idée est de produire des courbes en faisant varier le nombre CPU, la RAM, le nombre d’échantillons ou encore la profondeur du séquençage (30X ou 200X). Dans un second temps, un nombre de CPU/RAM idéal pourra être défini pour une exécution optimale du pipeline suivant le nombre et la taille des échantillons.
 

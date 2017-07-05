@@ -1,6 +1,6 @@
-# I – Outils bioinformatiques disponibles en version Spark
+# Outils bioinformatiques disponibles en version Spark
 
-	A – SparkBWA [1]
+	SparkBWA [1]
 
 SparkBWA est un développement qui intègre l’outil Burrows-Wheeler Aligner (BWA) dans le  framework Spark Apache. BWA permet d’aligner les séquences issues d’un séquençage à haut débit sur une référence (par exemple, le génome humain). Avant d’utiliser SparkBWA, il faut créer des index propres au génome de référence avec l’outil « bwa index ». Les fichiers d’entrées de SparkBWA sont les même que BWA, soit un (single-end) ou deux (paired-end) Fastq. Le résultat est un dossier avec plusieurs BAM. Pour les regrouper, il est possible d’utiliser l’outil « samtools merge » [2] ou « Picard MergeSamFiles » [3]. A première vue, ces outils ne sont pas encore disponibles en version Spark. On peut envisager un développement pour trier et regrouper les différents BAM.
 Lien de téléchargement de l’outil : https://github.com/citiususc/SparkBWA

@@ -1,5 +1,3 @@
-# Glossaire
-
 ## Génomique
 
 ## Spark
